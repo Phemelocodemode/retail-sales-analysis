@@ -46,7 +46,7 @@ All data cleaning logic is documented in:
 
 ```
 
-/sql/01_data_cleaning.sql
+/data/sql/01_data_cleaning.sql
 
 ```
 
@@ -65,7 +65,7 @@ Relevant queries are documented in:
 
 ```
 
-/sql/02_exploratory_analysis.sql
+/data/sql/02_exploratory_analysis.sql
 
 ```
 
@@ -92,7 +92,7 @@ All business queries are documented in:
 
 ```
 
-/sql/03_business_questions.sql
+/data/sql/03_business_questions.sql
 
 ```
 
